@@ -1,0 +1,4 @@
+# Nunca: este modulo NO debe contener ninguna llave. Las llaves de aplicacion
+# de Zitadel viven en el servidor de cada producto, montadas en el contenedor.
+*.json
+!testdata/*.json
